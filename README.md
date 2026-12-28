@@ -37,11 +37,11 @@ This project demonstrates the implementation of basic **CRUD (Create, Read, Upda
 
 ## 📸 Application Screenshot
 
-![New Product](screenshots/newproduct.png)
+![New Product](newproduct.png)
 
-![Display Products](screenshots/display.png)
+![Display Products](display.png)
 
-![Delete Product](screenshots/delete.png)
+![Delete Product](delete.png)
 
 ## 🎯 Learning Objectives
 
