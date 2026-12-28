@@ -35,7 +35,13 @@ This project demonstrates the implementation of basic **CRUD (Create, Read, Upda
 
 ## 📸 Application Screenshot
 
-![Product Management App](screenshots/product-list-app.png)
+## 📸 Application Screenshot
+
+![New Product](screenshots/newproduct.png)
+
+![Display Products](screenshots/display.png)
+
+![Delete Product](screenshots/delete.png)
 
 ## 🎯 Learning Objectives
 
