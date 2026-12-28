@@ -35,8 +35,6 @@ This project demonstrates the implementation of basic **CRUD (Create, Read, Upda
 
 ## 📸 Application Screenshot
 
-## 📸 Application Screenshot
-
 ![New Product](newproduct.png)
 
 ![Display Products](display.png)
